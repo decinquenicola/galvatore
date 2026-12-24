@@ -1,0 +1,9 @@
+[package]
+name = "galvatore-proxy"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Proxy between an LLM agent and the device it controls"
+repository = "https://github.com/decinquenicola/galvatore"
+
+[dependencies]
